@@ -1,3 +1,2 @@
-import {test, expecrt} from '@playwright/test';
-import { LoginPage } from '../pages/loginPage';
+import {test, expect} from '@playwright/test';
 import TestData from '../data/testData.json';  

@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test'; 
-import { RegisterPage } from '../pages/register.Page';
+import { RegisterPage } from '../pages/registerPage';
 import  TestData  from '../data/testData.json';
 
 let registerPage: RegisterPage;
