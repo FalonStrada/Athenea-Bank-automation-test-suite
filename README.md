@@ -26,7 +26,7 @@ React / Redux
 
 Node.js / Express
 
-Cypress (E2E Testing)
+Playwright (E2E Testing)
 
 Axios / Fetch API
 
