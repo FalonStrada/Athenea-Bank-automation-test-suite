@@ -1,4 +1,4 @@
-## ✨ Redux Athena Bank ✨ ##
+## ✨ Redux Athena Bank ✨
 
 Full-stack banking application designed to manage accounts, record transactions (deposits, transfers, account lifecycle events), and display a comprehensive activity dashboard.
 
@@ -46,7 +46,10 @@ The test code follows best practices for structure and reusability, making it ea
 
 This project was developed as part of the practical exercises from the QA and Test Automation course.
 Below is the certificate obtained upon completion:
-ID: 9932b41a-e346-47bc-84af-8490da7d775d
+
+<p align="center">
+  <img src="./assets/certificate.png" alt="Certificate of Completion" width="500"/>
+</p>
 
 ⚖️ License
 
@@ -54,4 +57,3 @@ This project is licensed under the MIT License
 .
 
 💡 Note: The application runs locally. Make sure to install dependencies and start the project before running tes
-
